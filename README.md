@@ -16,7 +16,7 @@ We let our world exist through the simple act of observation.
 
 ## Technology
 
-- Python coursework from CMSC 135 at Montgomery College, Fall 2022, preserved in a private archive with source and date provenance
+- [Python coursework](https://github.com/onjatianarazafimanjaka/montgomery-college-python) from CMSC 135 at Montgomery College, Fall 2022, with source and date provenance
 - Home SOC lab using Wazuh and pfSense
 - Active Directory network with DNS, DHCP, organizational units, and Group Policy
 - Linux personal cloud hosted on a Raspberry Pi
